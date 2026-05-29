@@ -1,4 +1,4 @@
-from urls import run_portal
+from hm5.urls import run_portal
 
 
 if __name__ == "__main__":
